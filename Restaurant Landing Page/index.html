@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Friendly Fork</title>
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="custom.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg mb-0">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="assets/logo.png" alt="The Friendly Fork Logo" width="50" class="me-2" />
+        <span id="nav-brand">The Friendly Fork</span>
+      </a>
+      <div class="ms-auto">
+        <button id="lang-en" class="btn btn-outline-light btn-sm me-1" type="button">EN</button>
+        <button id="lang-fr" class="btn btn-outline-light btn-sm" type="button">FR</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="d-flex flex-column align-items-center justify-content-center text-center py-5">
+    <img src="assets/logo.png" alt="The Friendly Fork Logo" width="180" class="mb-3" />
+    <h1 id="hero-title" class="display-4 mb-3">Welcome to The Friendly Fork</h1>
+    <p id="hero-subtitle" class="lead">Enjoy delicious food in the heart of Paris!</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-5">
+    <div class="container text-center">
+      <h2 id="about-title" class="mb-4">Our Story</h2>
+      <p id="about-text" class="mb-4">
+        At The Friendly Fork, we believe that great food brings people together. Our journey began with a simple idea:
+        to create a cozy space where friends and families could share delicious meals and make lasting memories.
+        Inspired by flavors from around the world and a love for warm hospitality, we built our restaurant in the heart of Paris.
+        Every dish on our menu is prepared with care, passion, and the freshest ingredients. Whether you’re joining us for a quick lunch or a special celebration,
+        we’re here to make you feel at home. Welcome to The Friendly Fork—where every meal is served with a smile!
+      </p>
+      <img src="assets/about us.jpg" alt="About us" class="img-fluid rounded" width="400" />
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="py-5">
+    <div class="container">
+      <h2 id="menu-title" class="text-center mb-4">Menu Highlights</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-4">
+          <div class="card text-center">
+            <img src="assets/burger.jpg" class="card-img-top" alt="Burger" />
+            <div class="card-body">
+              <h5 id="dish-burger" class="card-title">Loaded Veggie Burger</h5>
+              <p id="desc-burger" class="card-text">House-made veggie patty stacked with lettuce, tomato, onion, and tangy sauce.</p>
+              <span id="price-burger" class="badge bg-warning text-dark fs-5">€12</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card text-center">
+            <img src="assets/paneer.jpg" class="card-img-top" alt="Paneer Tikka" />
+            <div class="card-body">
+              <h5 id="dish-paneer" class="card-title">Spicy Paneer Tikka</h5>
+              <p id="desc-paneer" class="card-text">Cubes of paneer cheese marinated in spices and grilled, served with mint chutney.</p>
+              <span id="price-paneer" class="badge bg-warning text-dark fs-5">€8</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card text-center">
+            <img src="assets/lava.jpg" class="card-img-top" alt="Lava Cake" />
+            <div class="card-body">
+              <h5 id="dish-lava" class="card-title">Warm Chocolate Lava Cake</h5>
+              <p id="desc-lava" class="card-text">Individual chocolate cake with a gooey molten center, served with vanilla ice cream.</p>
+              <span id="price-lava" class="badge bg-warning text-dark fs-5">€7</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-4">Gallery</h2>
+      <div class="row g-2">
+        <div class="col-6 col-md-3"><img src="assets/g1.jpg" class="img-fluid rounded" alt="Gallery 1" /></div>
+        <div class="col-6 col-md-3"><img src="assets/g2.jpg" class="img-fluid rounded" alt="Gallery 2" /></div>
+        <div class="col-6 col-md-3"><img src="assets/g3.jpg" class="img-fluid rounded" alt="Gallery 3" /></div>
+        <div class="col-6 col-md-3"><img src="assets/g4.jpg" class="img-fluid rounded" alt="Gallery 4" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+<section class="testimonial-section py-5">
+  <div class="container">
+    <h2 id="testimonial-title" class="mb-4 text-center">Testimonials</h2>
+    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active text-center">
+          <img src="assets/reviewer.jpg" class="rounded-circle mb-3" width="80" alt="Reviewer 1 Photo">
+          <p id="testimonial-1" class="testimonial-text">“The food was absolutely delicious and the atmosphere was so inviting!”</p>
+          <span id="reviewer-1" class="testimonial-name">Sophie Laurent</span>
+        </div>
+        <div class="carousel-item text-center">
+          <img src="assets/reviewer2.jpg" class="rounded-circle mb-3" width="80" alt="Reviewer 2 Photo">
+          <p id="testimonial-2" class="testimonial-text">“Best veggie burger I’ve ever tasted. Will come again!”</p>
+          <span id="reviewer-2" class="testimonial-name">Emily Carter</span>
+        </div>
+        <div class="carousel-item text-center">
+          <img src="assets/reviewer3.jpg" class="rounded-circle mb-3" width="80" alt="Reviewer 3 Photo">
+          <p id="testimonial-3" class="testimonial-text">“Le personnel est chaleureux et la cuisine est excellente.”</p>
+          <span id="reviewer-3" class="testimonial-name">Isabella Martínez</span>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 id="contact-title" class="text-center mb-4">Contact & Location</h2>
+      <div class="row">
+        <div class="col-md-6 mb-4">
+          <h5 id="address-title">Address</h5>
+          <p id="address-text">Place de la Concorde, 75008 Paris, France</p>
+          <h5 id="phone-title">Phone</h5>
+          <p id="phone-text">+33 1 23 45 67 89</p>
+          <h5 id="email-title">Email</h5>
+          <p id="email-text">friendlyfork@gmail.com</p>
+          <!-- Google Maps Embed -->
+          <div class="ratio ratio-16x9">
+            <iframe src="https://www.google.com/maps?q=Place+de+la+Concorde,+Paris,+France&output=embed" allowfullscreen></iframe>
+          </div>
+        </div>
+        <div class="col-md-6 mb-4">
+          <form id="contactForm">
+            <div class="mb-3">
+              <label id="form-name-label" for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required minlength="2">
+            </div>
+            <div class="mb-3">
+              <label id="form-email-label" for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <label id="form-message-label" for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="3" placeholder="Your Message" required minlength="10" maxlength="500"></textarea>
+            </div>
+            <div id="formAlert" style="display:none"></div>
+            <button id="form-submit-btn" type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 text-center">
+    <div class="container">
+      <span>&copy; 2025 The Friendly Fork. All rights reserved.</span>
+      <div class="mt-2">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS Bundle and Language Switcher -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

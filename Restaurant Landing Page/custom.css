@@ -1,0 +1,126 @@
+/* Maroon/gold brand style for The Friendly Fork */
+
+/* Body background */
+body {
+  background: #2c0c17;
+  color: #fff8e7;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Navbar gradient and gold text */
+.navbar {
+  background: linear-gradient(90deg, #3b0a19 0%, #2c0c17 100%);
+  border-bottom: 2px solid #d0b25f;
+}
+.navbar-brand span,
+.nav-link {
+  color: #e3c16f !important;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: bold;
+}
+
+/* Language buttons */
+.btn-outline-light {
+  border: 1px solid #e3c16f;
+  color: #e3c16f;
+  background: transparent;
+}
+.btn-outline-light.active,
+.btn-outline-light:focus {
+  background: #e3c16f;
+  color: #2c0c17;
+}
+
+/* Hero section gradient */
+#hero {
+  background: linear-gradient(135deg, #511a2e 0%, #2c0c17 100%);
+  color: #e3c16f;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 1px 1px 8px #000;
+}
+
+/* Sections titles */
+h1, h2, h3, .navbar-brand span, .card-title, .testimonial-name {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: 1px;
+  color: #e3c16f;
+}
+
+/* Card (menu, etc.) style */
+.card {
+  background: #3b0a19;
+  border: 1px solid #d0b25f;
+  color: #e3c16f;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(44,12,23,0.15);
+  transition: all 0.3s;
+}
+.card:hover {
+  box-shadow: 0 16px 32px rgba(44,12,23,0.25);
+  transform: translateY(-4px) scale(1.03);
+}
+
+/* Testimonials section */
+.testimonial-section {
+  background: linear-gradient(135deg, #511a2e 0%, #2c0c17 100%);
+  color: #f6d365;
+}
+.carousel-item,
+.testimonial-text,
+.testimonial-name {
+  color: #f6d365 !important;
+}
+.testimonial-name {
+  font-weight: bold;
+}
+
+/* Contact section */
+#contact h5, #contact p, #contact .form-label {
+  color: #e3c16f;
+}
+#contactForm .form-control:focus {
+  border-color: #f6d365;
+  box-shadow: 0 0 0 0.2rem rgba(246, 211, 101, .25);
+}
+.btn-primary {
+  background-color: #e3c16f;
+  border-color: #d0b25f;
+  color: #2c0c17;
+  font-weight: bold;
+}
+.btn-primary:hover {
+  background-color: #d0b25f;
+  color: #fff8e7;
+}
+
+/* Footer style */
+footer {
+  background: linear-gradient(90deg, #2c0c17 0%, #511a2e 100%);
+  color: #e3c16f;
+  border-top: 2px solid #d0b25f;
+  letter-spacing: 2px;
+}
+footer a {
+  color: #d0b25f;
+  margin: 0 6px;
+  font-size: 1.3rem;
+  transition: color 0.2s;
+}
+footer a:hover {
+  color: #e3c16f;
+}
+
+/* Responsive tweaks */
+@media (max-width: 575.98px) {
+  #hero {
+    min-height: 220px;
+    padding: 32px 0;
+  }
+  .card {
+    margin-bottom: 20px;
+  }
+}
